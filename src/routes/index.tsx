@@ -100,7 +100,7 @@ function Landing() {
           <Feature
             icon={<MapPin className="h-5 w-5" />}
             title="Pick your locality"
-            body="BookMyShow-style picker with GPS detect and nearby-town matching within ~10 km."
+            body="Location picker with GPS detect and ~10 km nearby-town matching."
           />
           <Feature
             icon={<Users className="h-5 w-5" />}
