@@ -9,7 +9,7 @@ GRANT EXECUTE ON FUNCTION public.has_role(uuid, public.app_role) TO service_role
 INSERT INTO public.user_roles (user_id, role)
 SELECT u.id, 'admin'::public.app_role
 FROM auth.users u
-WHERE lower(u.email) = 'floq@gmail.com'
+WHERE lower(u.email) = 'floq.gigs@gmail.com'
   AND NOT EXISTS (
     SELECT 1
     FROM public.user_roles ur
